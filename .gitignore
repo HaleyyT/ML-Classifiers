@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter / editor junk
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS / temp
+*.swp
+*.tmp
+*.temp
