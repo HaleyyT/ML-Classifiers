@@ -32,6 +32,9 @@ A2_FILES/
 
   decision_tree_star/
     program.py   # pruned/improved tree
+  
+  report/
+  ML_Report.pdf
 
   stratified-folds/        # stratified CV utilities
   accuracy_predict/
@@ -42,7 +45,7 @@ A2_FILES/
   readme.md
 
   ```
-  
+
 ## How to Run
 1) Setup (recommended)
 
