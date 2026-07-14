@@ -1,7 +1,7 @@
-# Health Dataset Classifiers (Pima Indians Diabetes) — Naive Bayes + Decision Tree (+ Pruning)
+# Health Dataset Classifiers — Naive Bayes + Decision Tree (Pruning)
 
 This project implements and compares multiple classifiers on the **Pima Indians Diabetes** dataset, with a focus on:
-- building models from scratch (assignment-style implementation)
+- building models from scratch 
 - **stratified k-fold cross validation** for reliable evaluation
 - improving a baseline decision tree using **pruning / optimization** to reduce overfitting
 
@@ -16,7 +16,7 @@ This project implements and compares multiple classifiers on the **Pima Indians 
 - Tree learning + splitting criteria (as implemented in code)
 - **Pruning** to control model complexity and reduce overfitting
 - **Stratified cross validation** to preserve class distribution per fold
-- Basic evaluation utilities (accuracy + prediction)
+- Evaluation utilities (accuracy + prediction)
 
 ---
 
@@ -68,7 +68,7 @@ Dataset: pima.csv (or update the script to point to your desired CSV)
 cd ../decision_tree
 python3 program.py
 
-4) Decision Tree (improved / pruned)
+4) Decision Tree (improved with gain ration & early stopping / pruned)
 cd ../decision_tree_star
 python3 program.py
 
